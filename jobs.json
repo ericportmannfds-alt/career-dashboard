@@ -1,16 +1,27 @@
 {
-  "updated": "2026-11-29",
-  "source": "Automatisch aktualisiert - 19 Karriere + 11 Studi-Jobs (Google Jobs)",
+  "updated": "2026-11-30",
+  "source": "Automatisch aktualisiert - 20 Karriere + 9 Studi-Jobs (Google Jobs)",
   "jobs": [
     {
-      "t": "Marketing Manager (M/W)",
-      "co": "Axians",
+      "t": "Front Office Trainee (m/w/d)",
+      "co": "Mandarin Oriental",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://careers.mandarinoriental.com/jobs/front-office-trainee-m-w-d-luzern-switzerland-2a0895b5-abce-4861-9f39-55a5cfc3230c",
+      "posted": "2026-11-30T11:00:00.000Z"
+    },
+    {
+      "t": "Performance Marketing Manager",
+      "co": "JamesEdition AB",
       "loc": "Schweiz",
       "gate": "a",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/0127626d4fe0eb7250820afbe24907d9",
+      "u": "https://www.jobilize.com/job/ch-bern-performance-marketing-manager-jamesedition-ab-hiring-now-job",
       "posted": "2026-11-28T00:00:00.000Z"
     },
     {
@@ -22,6 +33,17 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
       "u": "https://ch.trabajo.org/stellenangebot-3139-5e792839d48528f403597d8e53c1915b",
+      "posted": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "t": "Growth Marketing Lead - Demand Gen (SaaS)",
+      "co": "ahead AG",
+      "loc": "Bern",
+      "gate": "r",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/jdp/-7142515640889876575",
       "posted": "2026-11-25T00:00:00.000Z"
     },
     {
@@ -47,17 +69,6 @@
       "posted": "2026-11-25T00:00:00.000Z"
     },
     {
-      "t": "Graduate - Cyber Security",
-      "co": "KPMG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.trabajo.org/stellenangebot-1917-87b612272ce257e95a54c0dfb2152366",
-      "posted": "2026-11-25T00:00:00.000Z"
-    },
-    {
       "t": "Marketing Managerin / Marketing Manager, 100%",
       "co": "Stiftung Ballenberg",
       "loc": "Schweiz",
@@ -80,14 +91,14 @@
       "posted": "2026-11-24T00:00:00.000Z"
     },
     {
-      "t": "Trainee (h/f/d) Store Manager",
-      "co": "0556 Fielmann AG",
+      "t": "Junior System Administrator",
+      "co": "CH_Prog_Partner_Whatjobs_Mixed_CPC",
       "loc": "Schweiz",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=640376770444133585",
+      "u": "https://ch.trabajo.org/stellenangebot-5483-43fd803f26b30141c48c85edc19db492",
       "posted": "2026-11-24T00:00:00.000Z"
     },
     {
@@ -113,6 +124,17 @@
       "posted": "2026-11-24T00:00:00.000Z"
     },
     {
+      "t": "Trainee Investment Team (Junior Analyst)",
+      "co": "Philos & Partners Ltd.",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=641597012327531435",
+      "posted": "2026-11-22T00:00:00.000Z"
+    },
+    {
       "t": "European Graduate Programme - Switzerland (m/f/d)",
       "co": "Linde PLC",
       "loc": "Pfungen",
@@ -121,6 +143,17 @@
       "cool": false,
       "why": "Sales/Business-Development in Pfungen — skalierbarer Einstieg, dein Kernpfad.",
       "u": "https://www.jobleads.com/ch/job/european-graduate-programme-switzerland-m-f-d--pfungen--ef034cfc3bf45280799d3b6dd1ba9c459",
+      "posted": "2026-11-22T00:00:00.000Z"
+    },
+    {
+      "t": "Store Manager Trainee Baden – Filialleitung in 9–12 Monaten",
+      "co": "JYSK",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.jobleads.com/ch/job/store-manager-trainee-baden-filialleitung-in-9-12-monaten--switzerland--ebe596f030f78ac59c9d44b675e939a32",
       "posted": "2026-11-22T00:00:00.000Z"
     },
     {
@@ -168,37 +201,15 @@
       "posted": "2026-11-20T00:00:00.000Z"
     },
     {
-      "t": "Outbound Logistics Team Lead – E‑commerce Growth",
-      "co": "Startupvalleys",
-      "loc": "Schweiz",
-      "gate": "r",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/d3359bc72da77b1e6c04b3b46cbda2ee",
-      "posted": "2026-11-15T00:00:00.000Z"
-    },
-    {
       "t": "F&B Management Trainee",
       "co": "BEST WESTERN PLUS HOTEL BERN",
-      "loc": "Schweiz",
+      "loc": "Lauperswil",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.womenforhire.com/job/switzerland/munchenwiler-be/f-b-management-trainee-259632/",
+      "why": "Sales/Business-Development in Lauperswil — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.womenforhire.com/job/switzerland/lauperswil-be/f-b-management-trainee-810215/",
       "posted": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "t": "European Graduate Programme - Switzerland (m/f/d)",
-      "co": "Linde Kryotechnik AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobs.ch/en/vacancies/detail/caac3ff8-2bd9-436b-b2b7-36e0a2bba601/",
-      "posted": "2026-11-02T00:00:00.000Z"
     },
     {
       "t": "Europäisches Graduate-Programm – Schweiz (m/w/d)",
@@ -223,26 +234,15 @@
       "posted": "2026-11-26T00:00:00.000Z"
     },
     {
-      "t": "Sachbearbeiterin Rechnungswesen Teilzeit (m/w/d)",
-      "co": "Kanton Aargau",
+      "t": "Sachbearbeiter / Sachbearbeiterin Administration im Tiefkühl-Bereich",
+      "co": "Bell Schweiz AG",
       "loc": "Schweiz",
       "gate": "g",
       "lane": "studi",
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch.jooble.org/rjdp/-4842488321925388826",
-      "posted": "2026-11-25T00:00:00.000Z"
-    },
-    {
-      "t": "Sachbearbeiter in Gebäudeunterhalt 60 - 80 Region Aarau / Fest Teilzeit",
-      "co": "absolutLIV AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://www.jobilize.com/job/ch-suhr-sachbearbeiter-geb-udeunterhalt-60-80-region-aarau-fest-teilzeit",
-      "posted": "2026-11-23T00:00:00.000Z"
+      "u": "https://jobs.stevenagefc.com/jobs/sachbearbeiter-sachbearbeiterin-administration-im-tiefkuhl-bereich-oensingen-solothurn/3087403858-2/",
+      "posted": "2026-11-24T00:00:00.000Z"
     },
     {
       "t": "Kundenberater (w/m/d) Versicherung Region Aarau Teilzeit/Vollzeit",
@@ -256,17 +256,6 @@
       "posted": "2026-11-22T00:00:00.000Z"
     },
     {
-      "t": "HR Sachbearbeiter*in",
-      "co": "Aargauische Kantonalbank",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch.trabajo.org/stellenangebot-2253-30110942eab92b7427c8da5b06cb01a1",
-      "posted": "2026-11-20T00:00:00.000Z"
-    },
-    {
       "t": "Sachbearbeiter/in Administration 60%",
       "co": "Stadt Solothurn",
       "loc": "Schweiz",
@@ -276,17 +265,6 @@
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://www.professional.ch/jobs/inserat/2916438-sachbearbeiter-in-administration-60",
       "posted": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "t": "Mitarbeiterin / Mitarbeiter Empfang / Telefonzentrale (w/m/d)",
-      "co": "Solothurner Spitäler AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch-fr.indeed.com/viewjob?jk=bf062152a2a1a8cd",
-      "posted": "2026-11-18T00:00:00.000Z"
     },
     {
       "t": "Wochenendjob Aushilfe(a) Minijob Olten",
@@ -322,15 +300,26 @@
       "posted": "2026-11-15T00:00:00.000Z"
     },
     {
-      "t": "Wochenendjob Empfangsaushilfe (a) Quereinsteiger Job Solothurn",
-      "co": "RECRUDO Nebenjobs",
-      "loc": "Solothurn",
+      "t": "Perfekter Studentenjob Olten  - Nebenjob 200€/Tag",
+      "co": "Corris AG",
+      "loc": "Olten",
       "gate": "g",
       "lane": "studi",
       "cool": false,
-      "why": "Büro/Empfang in Solothurn — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://www.recrudo.com/jobs/wochenendjob-empfangsaushilfe-a-quereinsteiger-job-945",
+      "why": "Teilzeit/Aushilfe in Olten — neben dem Studium machbar.",
+      "u": "https://www.recrudo.com/jobs/perfekter-studentenjob-schweiz-nebenjob-200tag-63",
       "posted": "2026-11-15T00:00:00.000Z"
+    },
+    {
+      "t": "Sachbearbeiter:in Administration (80 bis 100%)",
+      "co": "stiftungNETZ Heilpädagogischer Dienst",
+      "loc": "Aarau",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Aarau — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.jobscout24.ch/de/job/995e7e87-3bab-479f-965b-4b8a54038625/",
+      "posted": "2026-11-13T00:00:00.000Z"
     }
   ]
 }
