@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-02",
-  "source": "Automatisch aktualisiert - 30 Karriere + 8 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-03",
+  "source": "Automatisch aktualisiert - 19 Karriere + 7 Studi-Jobs (Google Jobs)",
   "jobs": [
+    {
+      "t": "System Integration Engineer (Junior Level)",
+      "co": "Experis",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.experis.ch/en/job/zollikofen/system-integration-engineer-junior-level/642334",
+      "posted": "2026-12-02T13:00:00.000Z"
+    },
     {
       "t": "Marketing Manager",
       "co": "Ballenberg",
@@ -11,51 +22,18 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
       "u": "https://www.jobijoba.ch/detailanzeige/93/a8b08b659316957def8504fa8cdac7c3",
-      "posted": "2026-12-01T06:00:00.000Z"
+      "posted": "2026-12-01T00:00:00.000Z"
     },
     {
-      "t": "Trainee Post Market",
-      "co": "Straumann",
+      "t": "Trainee Investment Team (Junior Analyst)",
+      "co": "Philos & Partners Ltd.",
       "loc": "Schweiz",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://careers.straumann.com/global/de/job/22812/Trainee-Post-Market",
+      "u": "https://ch.talent.com/view?id=641597012327531435",
       "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "t": "Trainee Recruitment Einstiegsprogramm (m/w/d)",
-      "co": "Sthree GMBH",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.womenforhire.com/job/switzerland/hunenberg-zg/trainee-recruitment-einstiegsprogramm-m-w-d-467220/",
-      "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "t": "Account Executive",
-      "co": "Amazon Web Services",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://ch.talent.com/view?id=648258224886126181",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Digital Marketing Manager – Content & Events",
-      "co": "Ballenberg",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/745520a40695e05f20d0fa8f12ec2320",
-      "posted": "2026-11-30T00:00:00.000Z"
     },
     {
       "t": "Brand Marketing Manager - FMCG (Suisse Romandie, Remote)",
@@ -66,6 +44,28 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
       "u": "https://www.jobijoba.ch/detailanzeige/93/5423159c9eeabb949efb416fc04a968f",
+      "posted": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "t": "Head of Marketing",
+      "co": "Keen",
+      "loc": "Bern",
+      "gate": "r",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/jdp/3015527343962117594",
+      "posted": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "t": "Trainee Recruitment Einstiegsprogramm (m/w/d)",
+      "co": "Sthree GMBH",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.womenforhire.com/job/switzerland/hunenberg-zg/trainee-recruitment-einstiegsprogramm-m-w-d-467220/",
       "posted": "2026-11-30T00:00:00.000Z"
     },
     {
@@ -80,59 +80,15 @@
       "posted": "2026-11-30T00:00:00.000Z"
     },
     {
-      "t": "Einkaufs-Trainee: Lieferantenmanagement & Erp",
-      "co": "Adecco",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=648245806528269588",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Front Office Trainee (m/w/d)",
-      "co": "Mandarin Oriental Hotel Group",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://de.glassdoor.ch/job-listing/jv?jl=1010339661624",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Senior Account Executive - Agency",
-      "co": "The Trade Desk",
+      "t": "Strategic B2B Marketing Lead – AI & GTM",
+      "co": "Axians Group",
       "loc": "Schweiz",
       "gate": "r",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://www.jobleads.com/ch/job/senior-account-executive-agency--genf--eaeb0b83e07c26a89ac66ec025f434a3e",
-      "posted": "2026-11-29T00:00:00.000Z"
-    },
-    {
-      "t": "Marketing- und Kommunikations-Manager",
-      "co": "NZZ-Mediengruppe",
-      "loc": "Schweiz",
-      "gate": "a",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://ch.trabajo.org/stellenangebot-5080-29f6e4e018b9d9521769137a016337ab",
-      "posted": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "t": "Account Executive, Public Sector",
-      "co": "Cisco Systems, Inc",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://www.jobleads.com/ch/job/account-executive-public-sector--rolle--e3549ce37f9bb65266a7ebe3e52706c57",
-      "posted": "2026-11-25T00:00:00.000Z"
+      "u": "https://www.jobleads.com/ch/job/strategic-b2b-marketing-lead-ai-gtm--bern--zurich--efcf96071c1c85d642d1cfe109e29f009",
+      "posted": "2026-11-29T00:00:00.000Z"
     },
     {
       "t": "Marketing Managerin / Marketing Manager, 100%",
@@ -146,17 +102,6 @@
       "posted": "2026-11-25T00:00:00.000Z"
     },
     {
-      "t": "Junior Marketing ManagerIn",
-      "co": "Blink AG",
-      "loc": "Bern",
-      "gate": "g",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/rjdp/9107681888786014910",
-      "posted": "2026-11-24T00:00:00.000Z"
-    },
-    {
       "t": "Nachwuchsführungskräfte Retail 1",
       "co": "Coop",
       "loc": "Schweiz",
@@ -168,14 +113,36 @@
       "posted": "2026-11-24T00:00:00.000Z"
     },
     {
-      "t": "Trainee Investment Team (Junior Analyst)",
-      "co": "Philos & Partners Ltd.",
-      "loc": "Schweiz",
+      "t": "Graduate — Corporate Audit | Fast-Track to Swiss CPA",
+      "co": "KPMG Switzerland",
+      "loc": "Vernier",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=641597012327531435",
+      "why": "Sales/Business-Development in Vernier — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.jobleads.com/ch/job/graduate-corporate-audit-fast-track-to-swiss-cpa--vernier--e91fbf965767352cc29b2dbf80fefa496",
+      "posted": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "t": "Junior Marketing ManagerIn",
+      "co": "Blink AG",
+      "loc": "Bern",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/rjdp/9107681888786014910",
+      "posted": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "t": "Associate Manager Digital Marketing",
+      "co": "Basel Area Business and Innovation",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://www.jobilize.com/job/ch-bern-associate-manager-digital-marketing-basel-area-business-innovation",
       "posted": "2026-11-23T00:00:00.000Z"
     },
     {
@@ -190,17 +157,6 @@
       "posted": "2026-11-23T00:00:00.000Z"
     },
     {
-      "t": "Marketing Manager - Online Marketing (m/w/d)",
-      "co": "Ballenberg - Freilichtmuseum der Schweiz",
-      "loc": "Bern",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/rjdp/-2345649912828265240",
-      "posted": "2026-11-22T00:00:00.000Z"
-    },
-    {
       "t": "Digital Marketing Manager - Content & Events",
       "co": "Ballenberg, Freilichtmuseum der Schweiz",
       "loc": "Bern",
@@ -212,26 +168,15 @@
       "posted": "2026-11-22T00:00:00.000Z"
     },
     {
-      "t": "Marketing Manager/in 100%",
-      "co": "Ballenberg, Freilichtmuseum der Schweiz",
+      "t": "Marketing Manager (m/w)",
+      "co": "Ballenberg - Freilichtmuseum der Schweiz",
       "loc": "Bern",
       "gate": "a",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/jdp/8509620529576239845",
+      "u": "https://ch.jooble.org/jdp/-5081661349191628015",
       "posted": "2026-11-22T00:00:00.000Z"
-    },
-    {
-      "t": "Enterprise Account Executive, Major Accounts",
-      "co": "Jobgether",
-      "loc": "Genf",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
-      "u": "https://www.jobilize.com/job/ch-geneva-enterprise-account-executive-major-accounts-jobgether-hiring",
-      "posted": "2026-11-20T00:00:00.000Z"
     },
     {
       "t": "Restaurants, Bars & Experiences Trainee (m/w/d)",
@@ -243,28 +188,6 @@
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
       "u": "https://careers.mandarinoriental.com/jobs/restaurants-bars-experiences-trainee-m-w-d-luzern-switzerland",
       "posted": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "t": "Key Account Manager (m/w/d)",
-      "co": "International SOS",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://opportunities.internationalsos.com/careers/job/563980771008493-key-account-manager-m-w-d--geneva-switzerland?domain=internationalsos.com",
-      "posted": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "t": "Head of Sales Switzerland (Geneva Based)",
-      "co": "Degroof Petercam",
-      "loc": "Genf",
-      "gate": "r",
-      "lane": "tech",
-      "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.linkedin.com/jobs/view/head-of-sales-switzerland-geneva-based-at-degroof-petercam-4483238218?refId=95clnoJLLtlU2907GaQrGw%3D%3D&trackingId=HO6HK3eTGUAP4UhYNigdwA%3D%3D",
-      "posted": "2026-11-17T00:00:00.000Z"
     },
     {
       "t": "Assurance XL Trainee Programm Start ab Oktober 2021",
@@ -289,59 +212,15 @@
       "posted": "2026-11-16T00:00:00.000Z"
     },
     {
-      "t": "SENIOR BUSINESS DEVELOPMENT AND MARKETING EXECUTIVE - GENEVA",
-      "co": "LALIVE",
-      "loc": "Schweiz",
-      "gate": "r",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobup.ch/en/jobs/detail/5ffd52b8-b1b6-46e9-ae1d-5c838e37aca5/",
-      "posted": "2026-11-06T00:00:00.000Z"
-    },
-    {
-      "t": "Account Manager/Account Director",
-      "co": "Mavericx",
-      "loc": "Schweiz",
-      "gate": "r",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://ch.talent.com/view?id=534436462847395814",
-      "posted": null
-    },
-    {
-      "t": "Sales and Business Development Manager",
-      "co": "Shipping and Trading Network",
-      "loc": "Genf",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://bebee.com/ch/jobs/sales-and-business-development-manager-shipping-and-trading-network-geneva--ss-ch-1buaxjl",
-      "posted": null
-    },
-    {
-      "t": "Corporate Account Sales Manager (m/f) 100%",
-      "co": "Lyreco Switzerland AG",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://www.jobs.ch/en/vacancies/detail/b2608e09-1c8b-44df-9cc5-6ecaa1d0443b/",
-      "posted": null
-    },
-    {
-      "t": "Wochenendjob Hotel(a) Studentenjob Olten",
-      "co": "RECRUDO Nebenjobs",
-      "loc": "Olten",
+      "t": "Hr-Sachbearbeiter:In 100% - Administration & Data-Management",
+      "co": "Schweizerische Post",
+      "loc": "Solothurn",
       "gate": "g",
       "lane": "studi",
       "cool": false,
-      "why": "Teilzeit/Aushilfe in Olten — neben dem Studium machbar.",
-      "u": "https://www.recrudo.com/jobs/wochenendjob-hotela-studentenjob-940",
-      "posted": "2026-12-01T00:00:00.000Z"
+      "why": "Büro/Empfang in Solothurn — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://ch.jooble.org/jdp/-2277651263524168387",
+      "posted": "2026-12-02T00:00:00.000Z"
     },
     {
       "t": "Sachbearbeiter Verkaufsinnendienst 80% - 100% (a)",
@@ -366,15 +245,15 @@
       "posted": "2026-11-30T00:00:00.000Z"
     },
     {
-      "t": "Befristet Leiterin Kundendienst 80-100 %, Region Olten",
-      "co": "Stöcklin Logistik",
-      "loc": "Solothurn",
+      "t": "Kauffrau/Kaufmann Empfang, Administration & Assistenz GL 80–100 %",
+      "co": "Solothurn Gebäudetechnik AG",
+      "loc": "Schweiz",
       "gate": "g",
       "lane": "studi",
       "cool": false,
-      "why": "Büro/Empfang in Solothurn — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch.jooble.org/jdp/8674399792056233177",
-      "posted": "2026-11-27T00:00:00.000Z"
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://local-job.ch/job/kauffrau-kaufmann-empfang-administration-assistenz-gl-80-100-3887322/",
+      "posted": "2026-11-26T00:00:00.000Z"
     },
     {
       "t": "Sachbearbeiter / Sachbearbeiterin Administration im Tiefkühl-Bereich",
@@ -385,29 +264,18 @@
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://jobs.stevenagefc.com/jobs/sachbearbeiter-sachbearbeiterin-administration-im-tiefkuhl-bereich-oensingen-solothurn/3087403858-2/",
-      "posted": "2026-11-25T00:00:00.000Z"
+      "posted": "2026-11-24T00:00:00.000Z"
     },
     {
-      "t": "Sachbearbeiterin Rechnungswesen Teilzeit (m/w/d)",
-      "co": "Kanton Aargau",
-      "loc": "Aarau",
+      "t": "Sachbearbeiter/in Administration 60%",
+      "co": "Stadt Solothurn",
+      "loc": "Schweiz",
       "gate": "g",
       "lane": "studi",
       "cool": false,
-      "why": "Büro/Empfang in Aarau — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch.jooble.org/rjdp/-4842488321925388826",
-      "posted": "2026-11-25T00:00:00.000Z"
-    },
-    {
-      "t": "Wochenendjob Aushilfe(a) Minijob Olten",
-      "co": "RECRUDO Nebenjobs",
-      "loc": "Olten",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Teilzeit/Aushilfe in Olten — neben dem Studium machbar.",
-      "u": "https://www.recrudo.com/jobs/wochenendjob-aushilfea-minijob-940",
-      "posted": "2026-11-16T00:00:00.000Z"
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.professional.ch/jobs/inserat/2916438-sachbearbeiter-in-administration-60",
+      "posted": "2026-11-20T00:00:00.000Z"
     },
     {
       "t": "Befristet Leiter*in Kundendienst 80-100 %, Region Olten",
