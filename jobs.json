@@ -1,127 +1,116 @@
 {
-  "updated": "2026-12-03",
-  "source": "Automatisch aktualisiert - 19 Karriere + 7 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-04",
+  "source": "Automatisch aktualisiert - 19 Karriere + 6 Studi-Jobs (Google Jobs)",
   "jobs": [
     {
-      "t": "System Integration Engineer (Junior Level)",
-      "co": "Experis",
+      "t": "Sales Executive Switzerland (Romandie)",
+      "co": "Mirabaud",
       "loc": "Schweiz",
       "gate": "g",
-      "lane": "konzern",
+      "lane": "tech",
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.experis.ch/en/job/zollikofen/system-integration-engineer-junior-level/642334",
-      "posted": "2026-12-02T13:00:00.000Z"
+      "u": "https://ch.talent.com/view?id=638504834188250872",
+      "posted": null
     },
     {
-      "t": "Marketing Manager",
-      "co": "Ballenberg",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/a8b08b659316957def8504fa8cdac7c3",
-      "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "t": "Trainee Investment Team (Junior Analyst)",
-      "co": "Philos & Partners Ltd.",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=641597012327531435",
-      "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "t": "Brand Marketing Manager - FMCG (Suisse Romandie, Remote)",
-      "co": "The Quality Group",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/5423159c9eeabb949efb416fc04a968f",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Head of Marketing",
-      "co": "Keen",
-      "loc": "Bern",
-      "gate": "r",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/jdp/3015527343962117594",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Trainee Recruitment Einstiegsprogramm (m/w/d)",
-      "co": "Sthree GMBH",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.womenforhire.com/job/switzerland/hunenberg-zg/trainee-recruitment-einstiegsprogramm-m-w-d-467220/",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Front Office Trainee (m/w/d)",
-      "co": "Mandarin Oriental",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://careers.mandarinoriental.com/jobs/front-office-trainee-m-w-d-luzern-switzerland-2a0895b5-abce-4861-9f39-55a5cfc3230c",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Strategic B2B Marketing Lead – AI & GTM",
-      "co": "Axians Group",
+      "t": "SENIOR BUSINESS DEVELOPMENT AND MARKETING EXECUTIVE - GENEVA",
+      "co": "LALIVE",
       "loc": "Schweiz",
       "gate": "r",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobleads.com/ch/job/strategic-b2b-marketing-lead-ai-gtm--bern--zurich--efcf96071c1c85d642d1cfe109e29f009",
-      "posted": "2026-11-29T00:00:00.000Z"
+      "u": "https://www.jobup.ch/en/jobs/detail/5ffd52b8-b1b6-46e9-ae1d-5c838e37aca5/",
+      "posted": null
     },
     {
-      "t": "Marketing Managerin / Marketing Manager, 100%",
-      "co": "Stiftung Ballenberg",
+      "t": "Head of Sales Switzerland (Geneva Based)",
+      "co": "Degroof Petercam",
+      "loc": "Genf",
+      "gate": "r",
+      "lane": "tech",
+      "cool": false,
+      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.linkedin.com/jobs/view/head-of-sales-switzerland-geneva-based-at-degroof-petercam-4483238218?refId=95clnoJLLtlU2907GaQrGw%3D%3D&trackingId=HO6HK3eTGUAP4UhYNigdwA%3D%3D",
+      "posted": null
+    },
+    {
+      "t": "Sales and Business Development Manager",
+      "co": "Shipping and Trading Network",
+      "loc": "Genf",
+      "gate": "a",
+      "lane": "tech",
+      "cool": false,
+      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://bebee.com/ch/jobs/sales-and-business-development-manager-shipping-and-trading-network-geneva--ss-ch-1buaxjl",
+      "posted": null
+    },
+    {
+      "t": "Enterprise Account Executive, Major Accounts",
+      "co": "Jobgether",
+      "loc": "Genf",
+      "gate": "g",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
+      "u": "https://www.jobilize.com/job/ch-geneva-enterprise-account-executive-major-accounts-jobgether-hiring",
+      "posted": null
+    },
+    {
+      "t": "Partner Account Executive - Switzerland (Rolle)",
+      "co": "Cisco",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
+      "u": "https://bebee.com/ch/jobs/partner-account-executive-switzerland-rolle-cisco-rolle-switzerland--t7xk-887402744",
+      "posted": null
+    },
+    {
+      "t": "Key Account Manager f/m/d Industrial Automation - Westschweiz",
+      "co": "IMI Plc Legacy Precision",
+      "loc": "Genf",
+      "gate": "a",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
+      "u": "https://www.jobilize.com/job/ch-geneva-key-account-manager-f-m-d-industrial-automation-westschweiz-q7bykh",
+      "posted": null
+    },
+    {
+      "t": "Strategic Cloud & AI Sales Executive | Public Sector",
+      "co": "Oracle Corporation",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "tech",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.jobleads.com/ch/job/strategic-cloud-ai-sales-executive-public-sector--genf--e26424181164b7f8248e2bad34ed5e694",
+      "posted": null
+    },
+    {
+      "t": "Sales & Product Manager - German-speaking Switzerland",
+      "co": "Galadrim",
       "loc": "Schweiz",
       "gate": "a",
+      "lane": "tech",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.jobleads.com/ch/job/sales-product-manager-german-speaking-switzerland--genf--e87622ac9dabcc758f66d715a6e4dec77",
+      "posted": null
+    },
+    {
+      "t": "Outbound Logistics Team Lead – E‑commerce Growth",
+      "co": "Startupvalleys",
+      "loc": "Schweiz",
+      "gate": "r",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://talents.studysmarter.de/companies/stiftung-ballenberg/bern/marketing-managerin-marketing-manager-100-49725978/",
-      "posted": "2026-11-25T00:00:00.000Z"
-    },
-    {
-      "t": "Nachwuchsführungskräfte Retail 1",
-      "co": "Coop",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.linkedin.com/jobs/view/nachwuchsf%C3%BChrungskr%C3%A4fte-retail-1-at-coop-4433228617",
-      "posted": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "t": "Graduate — Corporate Audit | Fast-Track to Swiss CPA",
-      "co": "KPMG Switzerland",
-      "loc": "Vernier",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Vernier — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobleads.com/ch/job/graduate-corporate-audit-fast-track-to-swiss-cpa--vernier--e91fbf965767352cc29b2dbf80fefa496",
-      "posted": "2026-11-24T00:00:00.000Z"
+      "u": "https://www.jobijoba.ch/detailanzeige/93/d3359bc72da77b1e6c04b3b46cbda2ee",
+      "posted": null
     },
     {
       "t": "Junior Marketing ManagerIn",
@@ -132,40 +121,40 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
       "u": "https://ch.jooble.org/rjdp/9107681888786014910",
-      "posted": "2026-11-23T00:00:00.000Z"
+      "posted": null
     },
     {
-      "t": "Associate Manager Digital Marketing",
-      "co": "Basel Area Business and Innovation",
+      "t": "Marketing Managerin / Marketing Manager, 100%",
+      "co": "Stiftung Ballenberg",
       "loc": "Schweiz",
-      "gate": "g",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobilize.com/job/ch-bern-associate-manager-digital-marketing-basel-area-business-innovation",
-      "posted": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "t": "European Graduate Programme - Switzerland (m/f/d)",
-      "co": "Linde PLC",
-      "loc": "Pfungen",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Pfungen — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobleads.com/ch/job/european-graduate-programme-switzerland-m-f-d--pfungen--ef034cfc3bf45280799d3b6dd1ba9c459",
-      "posted": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "t": "Digital Marketing Manager - Content & Events",
-      "co": "Ballenberg, Freilichtmuseum der Schweiz",
-      "loc": "Bern",
       "gate": "a",
       "lane": "growth",
       "cool": false,
-      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/jdp/2571753035729294585",
-      "posted": "2026-11-22T00:00:00.000Z"
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://talents.studysmarter.de/companies/stiftung-ballenberg/bern/marketing-managerin-marketing-manager-100-49725978/",
+      "posted": null
+    },
+    {
+      "t": "Außendienst-Experte Digitales Marketing & Vertrieb",
+      "co": "Ernst Schweizer AG",
+      "loc": "Schweiz",
+      "gate": "r",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://ch.talent.com/view?id=648832448314545851",
+      "posted": null
+    },
+    {
+      "t": "Marketing Manager",
+      "co": "Ballenberg",
+      "loc": "Schweiz",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://www.jobijoba.ch/detailanzeige/93/a8b08b659316957def8504fa8cdac7c3",
+      "posted": null
     },
     {
       "t": "Marketing Manager (m/w)",
@@ -176,51 +165,51 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
       "u": "https://ch.jooble.org/jdp/-5081661349191628015",
-      "posted": "2026-11-22T00:00:00.000Z"
+      "posted": null
     },
     {
-      "t": "Restaurants, Bars & Experiences Trainee (m/w/d)",
-      "co": "Mandarin Oriental",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
+      "t": "Bern: Digital Marketing Manager (a) – Remote (DACH-RAUM) – EduTech - €55,000",
+      "co": "Recrudo - Marketing Jobs",
+      "loc": "Bern",
+      "gate": "a",
+      "lane": "growth",
       "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://careers.mandarinoriental.com/jobs/restaurants-bars-experiences-trainee-m-w-d-luzern-switzerland",
-      "posted": "2026-11-20T00:00:00.000Z"
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://www.recrudo.com/jobs/digital-marketing-manager-a-remote-dach-raum-edutech-55000-881",
+      "posted": null
     },
     {
-      "t": "Assurance XL Trainee Programm Start ab Oktober 2021",
-      "co": "EY",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.nzz.ch/job/assurance-xl-trainee-programm-start-ab-oktober-2021/204989",
-      "posted": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "t": "Online Marketing Manager (m/w/d)",
-      "co": "Spataro Media",
+      "t": "Brand Marketing Manager - FMCG (Suisse Romandie, Remote)",
+      "co": "The Quality Group",
       "loc": "Schweiz",
       "gate": "a",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/fb804cf901fa6e6e33a4315b4daa9ec7",
-      "posted": "2026-11-16T00:00:00.000Z"
+      "u": "https://www.jobijoba.ch/detailanzeige/93/5423159c9eeabb949efb416fc04a968f",
+      "posted": null
     },
     {
-      "t": "Hr-Sachbearbeiter:In 100% - Administration & Data-Management",
-      "co": "Schweizerische Post",
-      "loc": "Solothurn",
-      "gate": "g",
-      "lane": "studi",
+      "t": "Head of Marketing",
+      "co": "Keen",
+      "loc": "Bern",
+      "gate": "r",
+      "lane": "growth",
       "cool": false,
-      "why": "Büro/Empfang in Solothurn — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch.jooble.org/jdp/-2277651263524168387",
-      "posted": "2026-12-02T00:00:00.000Z"
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/jdp/3015527343962117594",
+      "posted": null
+    },
+    {
+      "t": "Associate Manager Digital Marketing",
+      "co": "Basel Area Business and Innovation",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://www.jobilize.com/job/ch-bern-associate-manager-digital-marketing-basel-area-business-innovation",
+      "posted": null
     },
     {
       "t": "Sachbearbeiter Verkaufsinnendienst 80% - 100% (a)",
@@ -231,40 +220,18 @@
       "cool": false,
       "why": "Verkauf/Retail in Schweiz — Samstage & Nachmittage, planbar.",
       "u": "https://www.jobwinner.ch/job/14835236",
-      "posted": "2026-11-30T00:00:00.000Z"
+      "posted": null
     },
     {
-      "t": "Sachbearbeiter*in Empfang",
-      "co": "Fresh Food & Beverage Group",
+      "t": "Sachbearbeiter Administration Inspektionsstelle (mwd) (50)",
+      "co": "Eurofins",
       "loc": "Schweiz",
       "gate": "g",
       "lane": "studi",
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://ch.jobrapido.com/jobpreview/5124464948109377536",
-      "posted": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "t": "Kauffrau/Kaufmann Empfang, Administration & Assistenz GL 80–100 %",
-      "co": "Solothurn Gebäudetechnik AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://local-job.ch/job/kauffrau-kaufmann-empfang-administration-assistenz-gl-80-100-3887322/",
-      "posted": "2026-11-26T00:00:00.000Z"
-    },
-    {
-      "t": "Sachbearbeiter / Sachbearbeiterin Administration im Tiefkühl-Bereich",
-      "co": "Bell Schweiz AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://jobs.stevenagefc.com/jobs/sachbearbeiter-sachbearbeiterin-administration-im-tiefkuhl-bereich-oensingen-solothurn/3087403858-2/",
-      "posted": "2026-11-24T00:00:00.000Z"
+      "u": "https://ch.talent.com/view?id=646129293085379090",
+      "posted": null
     },
     {
       "t": "Sachbearbeiter/in Administration 60%",
@@ -275,7 +242,7 @@
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://www.professional.ch/jobs/inserat/2916438-sachbearbeiter-in-administration-60",
-      "posted": "2026-11-20T00:00:00.000Z"
+      "posted": null
     },
     {
       "t": "Befristet Leiter*in Kundendienst 80-100 %, Region Olten",
@@ -286,7 +253,29 @@
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://absolut-liv.ch/jobs/2240-100038-46-1",
-      "posted": "2026-11-12T00:00:00.000Z"
+      "posted": null
+    },
+    {
+      "t": "Wochenendjob Empfangsaushilfe (a) Quereinsteiger Job Solothurn",
+      "co": "RECRUDO Nebenjobs",
+      "loc": "Solothurn",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Solothurn — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.recrudo.com/jobs/wochenendjob-empfangsaushilfe-a-quereinsteiger-job-945",
+      "posted": null
+    },
+    {
+      "t": "Sachbearbeiter*in Empfang",
+      "co": "Fresh Food & Beverage Group, Migros Industrie",
+      "loc": "Aarau",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Aarau — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.learn4good.com/jobs/aarau/switzerland/administrative/5685696991/e/",
+      "posted": null
     }
   ]
 }
