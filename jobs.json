@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "source": "Automatisch aktualisiert - 19 Karriere + 6 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-05",
+  "source": "Automatisch aktualisiert - 28 Karriere + 6 Studi-Jobs (Google Jobs)",
   "jobs": [
     {
       "t": "Sales Executive Switzerland (Romandie)",
@@ -58,6 +58,17 @@
       "posted": null
     },
     {
+      "t": "Remote Enterprise Account Executive — Switzerland (DACH)",
+      "co": "GitGuardian",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
+      "u": "https://www.jobleads.com/ch/job/remote-enterprise-account-executive-switzerland-dach--genf--e7389e52b480f75684112aa4f848257d6",
+      "posted": null
+    },
+    {
       "t": "Partner Account Executive - Switzerland (Rolle)",
       "co": "Cisco",
       "loc": "Schweiz",
@@ -77,17 +88,6 @@
       "cool": false,
       "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
       "u": "https://www.jobilize.com/job/ch-geneva-key-account-manager-f-m-d-industrial-automation-westschweiz-q7bykh",
-      "posted": null
-    },
-    {
-      "t": "Strategic Cloud & AI Sales Executive | Public Sector",
-      "co": "Oracle Corporation",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobleads.com/ch/job/strategic-cloud-ai-sales-executive-public-sector--genf--e26424181164b7f8248e2bad34ed5e694",
       "posted": null
     },
     {
@@ -135,28 +135,6 @@
       "posted": null
     },
     {
-      "t": "Außendienst-Experte Digitales Marketing & Vertrieb",
-      "co": "Ernst Schweizer AG",
-      "loc": "Schweiz",
-      "gate": "r",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://ch.talent.com/view?id=648832448314545851",
-      "posted": null
-    },
-    {
-      "t": "Marketing Manager",
-      "co": "Ballenberg",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/a8b08b659316957def8504fa8cdac7c3",
-      "posted": null
-    },
-    {
       "t": "Marketing Manager (m/w)",
       "co": "Ballenberg - Freilichtmuseum der Schweiz",
       "loc": "Bern",
@@ -190,14 +168,36 @@
       "posted": null
     },
     {
-      "t": "Head of Marketing",
-      "co": "Keen",
-      "loc": "Bern",
+      "t": "Außendienst-Experte Digitales Marketing & Vertrieb",
+      "co": "Ernst Schweizer AG",
+      "loc": "Schweiz",
       "gate": "r",
       "lane": "growth",
       "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://ch.talent.com/view?id=648832448314545851",
+      "posted": null
+    },
+    {
+      "t": "Marketing Manager",
+      "co": "Ballenberg",
+      "loc": "Schweiz",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://www.jobijoba.ch/detailanzeige/93/a8b08b659316957def8504fa8cdac7c3",
+      "posted": null
+    },
+    {
+      "t": "Manager Digital Marketing - Switzerland",
+      "co": "Movado Group, Inc",
+      "loc": "Bern",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/jdp/3015527343962117594",
+      "u": "https://ch.jooble.org/jdp/7318603564449421424",
       "posted": null
     },
     {
@@ -209,6 +209,105 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
       "u": "https://www.jobilize.com/job/ch-bern-associate-manager-digital-marketing-basel-area-business-innovation",
+      "posted": null
+    },
+    {
+      "t": "Junior Produktmanager 100% – Vertrieb, Launch, Koordination",
+      "co": "CareerWallet",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=648699371619882683",
+      "posted": null
+    },
+    {
+      "t": "Junior Produktmanager (De/En) – Remote Möglich",
+      "co": "CareerWallet",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=648699386198365883",
+      "posted": null
+    },
+    {
+      "t": "Front Office Trainee (m/w/d)",
+      "co": "Mandarin Oriental",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://careers.mandarinoriental.com/jobs/front-office-trainee-m-w-d-luzern-switzerland-2a0895b5-abce-4861-9f39-55a5cfc3230c",
+      "posted": null
+    },
+    {
+      "t": "IT Graduate Programme",
+      "co": "bruederlinpartner Gruppe",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs-schweiz.ch/job/it-graduate-programme-66182?source=verified_job",
+      "posted": null
+    },
+    {
+      "t": "Nachwuchsführungskräfte Retail 1",
+      "co": "Coop",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.linkedin.com/jobs/view/nachwuchsf%C3%BChrungskr%C3%A4fte-retail-1-at-coop-4433228617",
+      "posted": null
+    },
+    {
+      "t": "Restaurants, Bars & Experiences Trainee (m/w/d)",
+      "co": "Mandarin Oriental",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://careers.mandarinoriental.com/jobs/restaurants-bars-experiences-trainee-m-w-d-luzern-switzerland",
+      "posted": null
+    },
+    {
+      "t": "Graduate — Corporate Audit | Fast-Track to Swiss CPA",
+      "co": "KPMG Switzerland",
+      "loc": "Vernier",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Vernier — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.jobrapido.com/jobpreview/6786551870719524864",
+      "posted": null
+    },
+    {
+      "t": "Store Manager Trainee: Lead Your Own Store in 9–12 Months",
+      "co": "JYSK",
+      "loc": "Samedan",
+      "gate": "r",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Samedan — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.jobleads.com/ch/job/store-manager-trainee-lead-your-own-store-in-9-12-months--samaden--eb2a807170f40c6d15b570b8b3b0b46c7",
+      "posted": null
+    },
+    {
+      "t": "Fast-Track Store Manager Trainee — Lead Your Own Store",
+      "co": "JYSK GmbH (Switzerland)",
+      "loc": "Schweiz",
+      "gate": "r",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://talents.studysmarter.de/companies/jysk-gmbh-switzerland/bulle/fast-track-store-manager-trainee-lead-your-own-store-48892406/",
       "posted": null
     },
     {
@@ -234,17 +333,6 @@
       "posted": null
     },
     {
-      "t": "Sachbearbeiter/in Administration 60%",
-      "co": "Stadt Solothurn",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://www.professional.ch/jobs/inserat/2916438-sachbearbeiter-in-administration-60",
-      "posted": null
-    },
-    {
       "t": "Befristet Leiter*in Kundendienst 80-100 %, Region Olten",
       "co": "absolutLIV AG",
       "loc": "Schweiz",
@@ -253,6 +341,17 @@
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://absolut-liv.ch/jobs/2240-100038-46-1",
+      "posted": null
+    },
+    {
+      "t": "Sachbearbeiter/in Administration 60%",
+      "co": "Stadt Solothurn",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.professional.ch/jobs/inserat/2916438-sachbearbeiter-in-administration-60",
       "posted": null
     },
     {
