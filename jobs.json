@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "source": "Automatisch aktualisiert - 28 Karriere + 6 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-06",
+  "source": "Automatisch aktualisiert - 29 Karriere + 10 Studi-Jobs (Google Jobs)",
   "jobs": [
     {
       "t": "Sales Executive Switzerland (Romandie)",
@@ -25,14 +25,25 @@
       "posted": null
     },
     {
-      "t": "Head of Sales Switzerland (Geneva Based)",
-      "co": "Degroof Petercam",
-      "loc": "Genf",
-      "gate": "r",
+      "t": "Key Account Manager (m/f/d)",
+      "co": "International SOS",
+      "loc": "Schweiz",
+      "gate": "a",
       "lane": "tech",
       "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.linkedin.com/jobs/view/head-of-sales-switzerland-geneva-based-at-degroof-petercam-4483238218?refId=95clnoJLLtlU2907GaQrGw%3D%3D&trackingId=HO6HK3eTGUAP4UhYNigdwA%3D%3D",
+      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
+      "u": "https://opportunities.internationalsos.com/careers/job/563980771008493-key-account-manager-m-f-d--geneva-switzerland?domain=internationalsos.com",
+      "posted": null
+    },
+    {
+      "t": "Account Executive - Public Sector, Romandie",
+      "co": "Cisco",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
+      "u": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2032099EXTERNALENGLOBAL/Account-Executive-Public-Sector-Romandie",
       "posted": null
     },
     {
@@ -47,6 +58,17 @@
       "posted": null
     },
     {
+      "t": "Head of Sales Switzerland (Geneva Based)",
+      "co": "Degroof Petercam",
+      "loc": "Genf",
+      "gate": "r",
+      "lane": "tech",
+      "cool": false,
+      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.linkedin.com/jobs/view/head-of-sales-switzerland-geneva-based-at-degroof-petercam-4483238218?refId=95clnoJLLtlU2907GaQrGw%3D%3D&trackingId=HO6HK3eTGUAP4UhYNigdwA%3D%3D",
+      "posted": null
+    },
+    {
       "t": "Enterprise Account Executive, Major Accounts",
       "co": "Jobgether",
       "loc": "Genf",
@@ -55,6 +77,17 @@
       "cool": false,
       "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
       "u": "https://www.jobilize.com/job/ch-geneva-enterprise-account-executive-major-accounts-jobgether-hiring",
+      "posted": null
+    },
+    {
+      "t": "Corporate Account Sales Manager (m/f) 100%",
+      "co": "Lyreco Switzerland AG",
+      "loc": "Schweiz",
+      "gate": "a",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
+      "u": "https://www.jobs.ch/en/vacancies/detail/b2608e09-1c8b-44df-9cc5-6ecaa1d0443b/",
       "posted": null
     },
     {
@@ -69,47 +102,14 @@
       "posted": null
     },
     {
-      "t": "Partner Account Executive - Switzerland (Rolle)",
-      "co": "Cisco",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://bebee.com/ch/jobs/partner-account-executive-switzerland-rolle-cisco-rolle-switzerland--t7xk-887402744",
-      "posted": null
-    },
-    {
-      "t": "Key Account Manager f/m/d Industrial Automation - Westschweiz",
-      "co": "IMI Plc Legacy Precision",
+      "t": "Digital Natives Account Executive",
+      "co": "WinsAbove",
       "loc": "Genf",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
-      "u": "https://www.jobilize.com/job/ch-geneva-key-account-manager-f-m-d-industrial-automation-westschweiz-q7bykh",
-      "posted": null
-    },
-    {
-      "t": "Sales & Product Manager - German-speaking Switzerland",
-      "co": "Galadrim",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobleads.com/ch/job/sales-product-manager-german-speaking-switzerland--genf--e87622ac9dabcc758f66d715a6e4dec77",
-      "posted": null
-    },
-    {
-      "t": "Outbound Logistics Team Lead – E‑commerce Growth",
-      "co": "Startupvalleys",
-      "loc": "Schweiz",
-      "gate": "r",
+      "gate": "g",
       "lane": "growth",
       "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/d3359bc72da77b1e6c04b3b46cbda2ee",
+      "why": "Growth/Marketing-Rolle in Genf — passt zu deinem Fokus.",
+      "u": "https://www.jobilize.com/job/ch-geneva-digital-natives-account-executive-winsabove-hiring-now-job",
       "posted": null
     },
     {
@@ -146,14 +146,14 @@
       "posted": null
     },
     {
-      "t": "Bern: Digital Marketing Manager (a) – Remote (DACH-RAUM) – EduTech - €55,000",
-      "co": "Recrudo - Marketing Jobs",
-      "loc": "Bern",
+      "t": "Marketing Manager/in 100%",
+      "co": "Ballenberg, Freilichtmuseum der Schweiz",
+      "loc": "Schweiz",
       "gate": "a",
       "lane": "growth",
       "cool": false,
-      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://www.recrudo.com/jobs/digital-marketing-manager-a-remote-dach-raum-edutech-55000-881",
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://talents.studysmarter.de/companies/ballenberg-freilichtmuseum-der-schweiz/bern/marketing-manager-in-100-49593704/",
       "posted": null
     },
     {
@@ -168,36 +168,25 @@
       "posted": null
     },
     {
-      "t": "Außendienst-Experte Digitales Marketing & Vertrieb",
-      "co": "Ernst Schweizer AG",
+      "t": "Marketing und Kommunikations-Manager -, befristet für Monate",
+      "co": "NZZ Mediengruppe",
       "loc": "Schweiz",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://ch.talent.com/view?id=647897528503371124",
+      "posted": null
+    },
+    {
+      "t": "Head of Marketing",
+      "co": "Keen",
+      "loc": "Bern",
       "gate": "r",
       "lane": "growth",
       "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://ch.talent.com/view?id=648832448314545851",
-      "posted": null
-    },
-    {
-      "t": "Marketing Manager",
-      "co": "Ballenberg",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/a8b08b659316957def8504fa8cdac7c3",
-      "posted": null
-    },
-    {
-      "t": "Manager Digital Marketing - Switzerland",
-      "co": "Movado Group, Inc",
-      "loc": "Bern",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://ch.jooble.org/jdp/7318603564449421424",
+      "u": "https://ch.jooble.org/jdp/3015527343962117594",
       "posted": null
     },
     {
@@ -212,6 +201,28 @@
       "posted": null
     },
     {
+      "t": "Marketing Manager (m/w/d)",
+      "co": "Congress Kursaal Interlaken AG",
+      "loc": "Schweiz",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://talents.studysmarter.de/companies/congress-kursaal-interlaken-ag/bern/marketing-manager-m-w-d-49499629/",
+      "posted": null
+    },
+    {
+      "t": "Sachbearbeiter_in Administration und Marketing",
+      "co": "Cinevital AG",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://www.professional.ch/jobs/inserat/2919165-sachbearbeiter_in-administration-und-marketing",
+      "posted": null
+    },
+    {
       "t": "Junior Produktmanager 100% – Vertrieb, Launch, Koordination",
       "co": "CareerWallet",
       "loc": "Schweiz",
@@ -220,6 +231,17 @@
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
       "u": "https://ch.talent.com/view?id=648699371619882683",
+      "posted": null
+    },
+    {
+      "t": "Trainee Recruitment Einstiegsprogramm (m/w/d)",
+      "co": "Sthree GMBH",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.womenforhire.com/job/switzerland/hunenberg-zg/trainee-recruitment-einstiegsprogramm-m-w-d-467220/",
       "posted": null
     },
     {
@@ -278,17 +300,6 @@
       "posted": null
     },
     {
-      "t": "Graduate — Corporate Audit | Fast-Track to Swiss CPA",
-      "co": "KPMG Switzerland",
-      "loc": "Vernier",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Vernier — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.jobrapido.com/jobpreview/6786551870719524864",
-      "posted": null
-    },
-    {
       "t": "Store Manager Trainee: Lead Your Own Store in 9–12 Months",
       "co": "JYSK",
       "loc": "Samedan",
@@ -311,6 +322,39 @@
       "posted": null
     },
     {
+      "t": "Perfekter Studentenjob Olten  - Nebenjob 200€/Tag",
+      "co": "Corris AG",
+      "loc": "Olten",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Teilzeit/Aushilfe in Olten — neben dem Studium machbar.",
+      "u": "https://www.recrudo.com/jobs/perfekter-studentenjob-schweiz-nebenjob-200tag-63",
+      "posted": null
+    },
+    {
+      "t": "Wochenendjob Aushilfe(a) Minijob Solothurn",
+      "co": "RECRUDO Nebenjobs",
+      "loc": "Solothurn",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Teilzeit/Aushilfe in Solothurn — neben dem Studium machbar.",
+      "u": "https://www.recrudo.com/jobs/wochenendjob-aushilfea-minijob-945",
+      "posted": null
+    },
+    {
+      "t": "Wochenendjob Hotel(a) Studentenjob Solothurn",
+      "co": "RECRUDO Nebenjobs",
+      "loc": "Solothurn",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Teilzeit/Aushilfe in Solothurn — neben dem Studium machbar.",
+      "u": "https://www.recrudo.com/jobs/wochenendjob-hotela-studentenjob-945",
+      "posted": null
+    },
+    {
       "t": "Sachbearbeiter Verkaufsinnendienst 80% - 100% (a)",
       "co": "Gi Group",
       "loc": "Schweiz",
@@ -319,6 +363,17 @@
       "cool": false,
       "why": "Verkauf/Retail in Schweiz — Samstage & Nachmittage, planbar.",
       "u": "https://www.jobwinner.ch/job/14835236",
+      "posted": null
+    },
+    {
+      "t": "Sachbearbeiter*in Gebäudeunterhalt 80%, Region Aarau / Fest Teilzeit",
+      "co": "absolutLIV",
+      "loc": "Suhr",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Suhr — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.jobs.ch/de/stellenangebote/detail/f6803274-30ae-48c7-b5f9-cb02c46160e7/",
       "posted": null
     },
     {
@@ -333,17 +388,6 @@
       "posted": null
     },
     {
-      "t": "Befristet Leiter*in Kundendienst 80-100 %, Region Olten",
-      "co": "absolutLIV AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://absolut-liv.ch/jobs/2240-100038-46-1",
-      "posted": null
-    },
-    {
       "t": "Sachbearbeiter/in Administration 60%",
       "co": "Stadt Solothurn",
       "loc": "Schweiz",
@@ -352,6 +396,17 @@
       "cool": false,
       "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://www.professional.ch/jobs/inserat/2916438-sachbearbeiter-in-administration-60",
+      "posted": null
+    },
+    {
+      "t": "Befristet Leiter*in Kundendienst 80-100 %, Region Olten",
+      "co": "absolutLIV AG",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://absolut-liv.ch/jobs/2240-100038-46-1",
       "posted": null
     },
     {
