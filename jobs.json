@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-11",
-  "source": "Automatisch aktualisiert - 29 Karriere + 2 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-12",
+  "source": "Automatisch aktualisiert - 30 Karriere + 5 Studi-Jobs (Google Jobs)",
   "jobs": [
+    {
+      "t": "Marketing Specialist (a) 100%",
+      "co": "Arthrex",
+      "loc": "Bern",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://www.stellen-bern.ch/job/marketing-specialist-a-100-2/",
+      "posted": "2026-12-12T01:00:00.000Z"
+    },
+    {
+      "t": "Direktverkaufsberater",
+      "co": "AGROLA AG",
+      "loc": "Bern",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Sales/Business-Development in Bern — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.jobscout24.ch/de/job/b85a1acf-c732-41ea-a681-dbf7cab95d10/",
+      "posted": "2026-12-11T23:00:00.000Z"
+    },
+    {
+      "t": "International Traineeship Program Global Operations Engineering",
+      "co": "Sika AG",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=649939023099406038",
+      "posted": "2026-12-11T23:00:00.000Z"
+    },
     {
       "t": "Marketing Executive (w/m/d)",
       "co": "WAGNER AG",
@@ -11,7 +44,18 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
       "u": "https://ch.jooble.org/jdp/-1846663730759442749",
-      "posted": "2026-12-11T11:00:00.000Z"
+      "posted": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "t": "HR Trainee",
+      "co": "Hero",
+      "loc": "Lenzburg",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Lenzburg — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.linkedin.com/jobs/view/hr-trainee-at-hero-4501356504",
+      "posted": "2026-12-11T00:00:00.000Z"
     },
     {
       "t": "Channel Account Manager",
@@ -22,18 +66,7 @@
       "cool": false,
       "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
       "u": "https://www.jobilize.com/amp/job/ch-geneva-channel-account-manager-tenable-hiring-now-job-immediately",
-      "posted": "2026-12-10T23:00:00.000Z"
-    },
-    {
-      "t": "B2B Marketing Manager (m/w/d)",
-      "co": "Jooble",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobijoba.ch/detailanzeige/93/e31da052e3f0223e2f23cd363e53d8cd",
-      "posted": "2026-12-10T23:00:00.000Z"
+      "posted": "2026-12-10T00:00:00.000Z"
     },
     {
       "t": "100% Business Development Officer",
@@ -47,15 +80,26 @@
       "posted": "2026-12-10T00:00:00.000Z"
     },
     {
-      "t": "Account Executive - Public Sector, Romandie",
-      "co": "Cisco",
-      "loc": "Schweiz",
+      "t": "Trainee Project Management 100% mit Option Festanstellung",
+      "co": "Mobilezone AG",
+      "loc": "Urnäsch",
       "gate": "g",
-      "lane": "tech",
+      "lane": "konzern",
       "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2032099EXTERNALENGLOBAL/Account-Executive-Public-Sector-Romandie",
-      "posted": "2026-12-08T00:00:00.000Z"
+      "why": "Sales/Business-Development in Urnäsch — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=649939184896969218",
+      "posted": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "t": "Digital Growth & Campaign Marketing Manager:in",
+      "co": "UZH Alumni",
+      "loc": "Bern",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/jdp/-5752502428752044512",
+      "posted": "2026-12-09T00:00:00.000Z"
     },
     {
       "t": "Digital Growth Marketing Manager:in - Homeoffice & Flexibilität",
@@ -66,17 +110,6 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
       "u": "https://ch.jooble.org/jdp/-3952592871798068847",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "t": "Online Marketing Manager:in.",
-      "co": "Innova Versicherungen AG",
-      "loc": "Muri bei Bern",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Muri bei Bern — passt zu deinem Fokus.",
-      "u": "https://ch.talent.com/view?id=649500717481725005",
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
@@ -91,17 +124,6 @@
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
-      "t": "(Trainee) Recruiter | Recruitment Consultant | Personalberater (m/w/d)",
-      "co": "Sthree GMBH",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.womenforhire.com/job/switzerland/niederrohrdorf-ag/trainee-recruiter-recruitment-consultant-personalberater-m-w-d-122093/",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
       "t": "Account Manager, Germany m/w/d",
       "co": "Pallon",
       "loc": "Genf",
@@ -113,14 +135,14 @@
       "posted": "2026-12-07T00:00:00.000Z"
     },
     {
-      "t": "Marketing Specialist",
-      "co": "Arthrex, Inc.",
-      "loc": "Schweiz",
+      "t": "Online Marketing Manager:in (a). / 100%",
+      "co": "Innova Versicherungen AG",
+      "loc": "Bern",
       "gate": "a",
       "lane": "growth",
       "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://ch.trabajo.org/stellenangebot-2429-d4d515fc4d3f91ac854701b12e03f1cc",
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://www.stellen-bern.ch/job/online-marketing-managerin-a-100-2/",
       "posted": "2026-12-07T00:00:00.000Z"
     },
     {
@@ -146,6 +168,28 @@
       "posted": "2026-12-07T00:00:00.000Z"
     },
     {
+      "t": "Global Engineering Excellence Graduate Trainee (f/m/d)",
+      "co": "JT International AG Dagmersellen",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://dagmersellen.ch.expertini.com/job/global-engineering-excellence-graduate-trainee-fmd-dagmersellen-jt-international-ag-dagmersellen-3876-3000298/",
+      "posted": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "t": "Pictet Graduate Programmes",
+      "co": "Pictet",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://www.traineeprogramme.ch/jobs/pictet-graduate-programmes",
+      "posted": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "t": "Bosch Junior Managers Program",
       "co": "Bosch",
       "loc": "Schweiz",
@@ -158,17 +202,6 @@
     },
     {
       "t": "Online Marketing Manager:in (a). / 100%",
-      "co": "Innova Versicherungen AG",
-      "loc": "Bern",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
-      "u": "https://www.stellen-bern.ch/job/online-marketing-managerin-a-100-2/",
-      "posted": "2026-12-06T00:00:00.000Z"
-    },
-    {
-      "t": "Online Marketing Manager:in (a). / 100%",
       "co": "innova Versicherungen AG",
       "loc": "Schweiz",
       "gate": "a",
@@ -176,28 +209,6 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
       "u": "https://talents.studysmarter.de/companies/innova-versicherungen-ag/bern/online-marketing-managerin-a-100-50609345/",
-      "posted": "2026-12-06T00:00:00.000Z"
-    },
-    {
-      "t": "Global Engineering Excellence Trainee - 12-Month Paid Tech",
-      "co": "JT International AG Dagmersellen",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://dagmersellen.ch.expertini.com/job/global-engineering-excellence-trainee-12-month-paid-tech-dagmersellen-jt-international-ag-dagmersellen-49-4701427/",
-      "posted": "2026-12-06T00:00:00.000Z"
-    },
-    {
-      "t": "2027 P.A.C.E. Graduate program - Client Coverage - Zurich",
-      "co": "DWS Group",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobleads.com/ch/job/2027-p-a-c-e-graduate-program-client-coverage-zurich--zurich--e66e4a9bac6048f50a54b1fb2f182f5dd",
       "posted": "2026-12-06T00:00:00.000Z"
     },
     {
@@ -212,6 +223,17 @@
       "posted": "2026-12-05T00:00:00.000Z"
     },
     {
+      "t": "Assurance XL Trainee Programm Start ab Oktober 2021",
+      "co": "EY",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.nzz.ch/job/assurance-xl-trainee-programm-start-ab-oktober-2021/204989",
+      "posted": "2026-12-03T00:00:00.000Z"
+    },
+    {
       "t": "Sales Account Specialist Geneva, Switzerland Marketing & Sales Posted 2 hours ago",
       "co": "DSM-Firmenich AG",
       "loc": "Genf",
@@ -223,15 +245,15 @@
       "posted": "2026-12-02T00:00:00.000Z"
     },
     {
-      "t": "Store Manager Trainee Baden – Filialleitung in 9–12 Monaten",
-      "co": "JYSK",
+      "t": "Senior  Account Manager",
+      "co": "SIX Group",
       "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
+      "gate": "r",
+      "lane": "tech",
       "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobleads.com/ch/job/store-manager-trainee-baden-filialleitung-in-9-12-monaten--switzerland--ebe596f030f78ac59c9d44b675e939a32",
-      "posted": "2026-11-30T00:00:00.000Z"
+      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
+      "u": "https://www.recruit.net/job/senior-account-manager-jobs/10322787880A5FD7",
+      "posted": "2026-12-01T00:00:00.000Z"
     },
     {
       "t": "Marketing Managerin / Marketing Manager, 100%",
@@ -254,17 +276,6 @@
       "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
       "u": "https://www.jobilize.com/job/ch-geneva-enterprise-account-executive-major-accounts-jobgether-hiring",
       "posted": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "t": "Key Account Manager (m/f/d)",
-      "co": "International SOS",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://opportunities.internationalsos.com/careers/job/563980771008493-key-account-manager-m-w-d--geneva-switzerland?domain=internationalsos.com",
-      "posted": "2026-11-17T00:00:00.000Z"
     },
     {
       "t": "Graduate Digital Offering",
@@ -300,15 +311,15 @@
       "posted": "2026-11-15T00:00:00.000Z"
     },
     {
-      "t": "F&B Management Trainee",
-      "co": "BEST WESTERN PLUS HOTEL BERN",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
+      "t": "Major Account Manager",
+      "co": "SonarSource SA",
+      "loc": "Genf",
+      "gate": "a",
+      "lane": "tech",
       "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.womenforhire.com/job/switzerland/munchenwiler-be/f-b-management-trainee-259632/",
-      "posted": "2026-11-13T00:00:00.000Z"
+      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
+      "u": "https://www.jobscout24.ch/en/job/359f0bc9-c8db-46c5-a3e3-77b188c6be9d/",
+      "posted": null
     },
     {
       "t": "German Sales and Customer Account Manager Hybrid in Athens",
@@ -320,6 +331,28 @@
       "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
       "u": "https://bebee.com/ch/jobs/german-sales-and-customer-account-manager-hybrid-in-athens-cross-border-talents-geneva--ss-ch-grtz28",
       "posted": null
+    },
+    {
+      "t": "Sachbearbeiter/-in Strafabteilung, 50-70%",
+      "co": "Kanton Solothurn",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.jobs.ch/de/stellenangebote/detail/f036a9ad-3ebc-42e6-a735-71c8fdecce7e/",
+      "posted": "2026-12-12T03:00:00.000Z"
+    },
+    {
+      "t": "Sachbearbeiter:in Administration  50-60%",
+      "co": "P. Sonderegger AG",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.careerkit.me/jobs/ch/sachbearbeiter-in-administration-50-60-p-sonderegger-ag-0huh8tf",
+      "posted": "2026-12-11T00:00:00.000Z"
     },
     {
       "t": "HR Sachbearbeiter / HR Sachbearbeiterin 60-80% in Olten",
@@ -342,6 +375,17 @@
       "why": "Büro/Empfang in Aarau — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://www.learn4good.com/jobs/aarau/switzerland/administrative/5685696991/e/",
       "posted": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "t": "Sachbearbeiter/-in, 80-100%",
+      "co": "Kanton Solothurn",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://ch-fr.indeed.com/viewjob?jk=c24c8246085d47e8",
+      "posted": "2026-11-23T00:00:00.000Z"
     }
   ]
 }
