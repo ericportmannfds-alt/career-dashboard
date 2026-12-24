@@ -1,16 +1,27 @@
 {
-  "updated": "2026-12-23",
-  "source": "Automatisch aktualisiert - 12 Karriere + 1 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-24",
+  "source": "Automatisch aktualisiert - 12 Karriere + 2 Studi-Jobs (Google Jobs)",
   "jobs": [
     {
-      "t": "Influencer Marketing Manager m/f/d",
+      "t": "Assurance XL Trainee Programm Start ab Oktober 2021",
+      "co": "EY",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.nzz.ch/job/assurance-xl-trainee-programm-start-ab-oktober-2021/204989",
+      "posted": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "t": "Performance Marketing Manager - Paid Social m/f/d",
       "co": "Hilobyaktiia",
       "loc": "Schweiz",
       "gate": "a",
       "lane": "growth",
       "cool": false,
       "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://www.jobilize.com/job/ch-bern-influencer-marketing-manager-m-f-d-hilobyaktiia-hiring-now",
+      "u": "https://www.jobilize.com/job/ch-bern-performance-marketing-manager-paid-social-m-f-d-hilobyaktiia",
       "posted": "2026-12-16T00:00:00.000Z"
     },
     {
@@ -69,36 +80,14 @@
       "posted": "2026-12-11T00:00:00.000Z"
     },
     {
-      "t": "Retail Leadership Graduate Program | Switzerland",
-      "co": "LVMH",
-      "loc": "Zürich",
-      "gate": "r",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Zürich — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://bebee.com/ch/jobs/retail-leadership-graduate-program-switzerland-lvmh-zurich--talent-649576237473530099",
-      "posted": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "t": "Geneva Trainee Associate (International Trade)",
-      "co": "Sidley Austin LLP",
-      "loc": "Genf",
+      "t": "Nachwuchsführungskräfte Retail",
+      "co": "Coop",
+      "loc": "Frauenfeld",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.linkedin.com/jobs/view/geneva-trainee-associate-international-trade-at-sidley-austin-llp-4500281158",
-      "posted": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "t": "Trainee Mechanical Engineering",
-      "co": "Axpo Group",
-      "loc": "Baden",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Baden — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=641863047867533327",
+      "why": "Sales/Business-Development in Frauenfeld — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.linkedin.com/jobs/view/nachwuchsf%C3%BChrungskr%C3%A4fte-retail-at-coop-4318350535",
       "posted": "2026-12-08T00:00:00.000Z"
     },
     {
@@ -124,26 +113,48 @@
       "posted": "2026-12-07T00:00:00.000Z"
     },
     {
-      "t": "Trainee CFO für Startups & KMU",
-      "co": "Z83",
+      "t": "Digital Growth Marketing Manager:in – Homeoffice & Flexibilität",
+      "co": "innova Versicherungen AG",
+      "loc": "Schweiz",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://talents.studysmarter.de/companies/innova-versicherungen-ag/bern/digital-growth-marketing-managerin-homeoffice-flexibilitaet-50609324/",
+      "posted": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "t": "International Traineeship Program - Global Operations / Engineering",
+      "co": "SIKA",
       "loc": "Schweiz",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/fr/view?id=645908766827940370",
-      "posted": "2026-12-01T00:00:00.000Z"
+      "u": "https://che.sika.com/it/karriere/jobs/job-posting-page/jid-d273d474-7df1-46a9-ba3c-8c5739847303.html",
+      "posted": "2026-12-02T00:00:00.000Z"
     },
     {
-      "t": "Werkstudent IT Application Testing mit Homeoffice",
-      "co": "univativ Schweiz AG",
-      "loc": "Schweiz",
+      "t": "Mitarbeiter/-in Rezeption / Empfang",
+      "co": "heyMia",
+      "loc": "Aarau",
       "gate": "g",
       "lane": "studi",
       "cool": false,
-      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
-      "u": "https://talents.studysmarter.de/companies/univativ-schweiz-ag/bern/werkstudent-it-application-testing-mit-homeoffice-49778760/",
-      "posted": "2026-11-25T00:00:00.000Z"
+      "why": "Büro/Empfang in Aarau — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://ch.jooble.org/rjdp/-4169563744081399664",
+      "posted": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "t": "Online-Nachhilfe geben: Programmieren. Eigener Stundensatz, freie Zeiteinteilung",
+      "co": "iTutorOnline",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": true,
+      "why": "Nachhilfe — hoher Stundenlohn (CHF 40–70), flexibel am Nachmittag.",
+      "u": "https://gratis-job-inserate.ch/inserat/online-nachhilfe-geben-programmieren-eigener-stundensatz-fre-81342",
+      "posted": "2026-12-10T00:00:00.000Z"
     }
   ]
 }
