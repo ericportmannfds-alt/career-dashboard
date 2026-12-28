@@ -1,17 +1,28 @@
 {
-  "updated": "2026-12-27",
-  "source": "Automatisch aktualisiert - 21 Karriere + 4 Studi-Jobs (Google Jobs)",
+  "updated": "2026-12-28",
+  "source": "Automatisch aktualisiert - 20 Karriere + 3 Studi-Jobs (Google Jobs)",
   "jobs": [
     {
-      "t": "Business Development Manager - AdTech",
-      "co": "Jobgether",
+      "t": "Senior Manager, Business Development - $153,700 - $233,600 A Year",
+      "co": "Electronic Arts",
       "loc": "Genf",
-      "gate": "a",
+      "gate": "r",
       "lane": "tech",
       "cool": false,
       "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobilize.com/job/ch-geneva-business-development-manager-adtech-jobgether-hiring-now",
-      "posted": "2026-12-24T00:00:00.000Z"
+      "u": "https://ch.talent.com/view?id=650964495918632169",
+      "posted": "2026-12-27T23:00:00.000Z"
+    },
+    {
+      "t": "Digital Marketing Manager (m/w/d) - 50%",
+      "co": "Adecco",
+      "loc": "Bern",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/jdp/5876576090221960333",
+      "posted": "2026-12-25T00:00:00.000Z"
     },
     {
       "t": "Trainee Firmen & Immobilien (m/w/d)",
@@ -22,17 +33,6 @@
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
       "u": "https://ch.linkedin.com/jobs/view/trainee-firmen-immobilien-m-w-d-at-schaffhauser-kantonalbank-4506166307",
-      "posted": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "t": "Quereinsteiger Marketing & Vertrieb Ziefen (m/w/d) – Bezahlte Ausbildung und anschliessend",
-      "co": "Wanyuri",
-      "loc": "Ziefen",
-      "gate": "g",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Ziefen — passt zu deinem Fokus.",
-      "u": "https://ch.talent.com/en/view?id=643700538585059307",
       "posted": "2026-12-24T00:00:00.000Z"
     },
     {
@@ -47,14 +47,14 @@
       "posted": "2026-12-24T00:00:00.000Z"
     },
     {
-      "t": "Graduate Program - International Corporate Tax Consulting",
-      "co": "Kpmg",
-      "loc": "Flawil",
+      "t": "Store Manager Trainee (a) 100% für die Region Thurgau",
+      "co": "JYSK",
+      "loc": "Schweiz",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Flawil — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=651559891854035458",
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=649001341084893427",
       "posted": "2026-12-24T00:00:00.000Z"
     },
     {
@@ -69,26 +69,15 @@
       "posted": "2026-12-23T00:00:00.000Z"
     },
     {
-      "t": "Enterprise Account Manager, Uber Eats - Geneva",
-      "co": "Uber",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://jobs.uber.com/en/jobs/306943",
-      "posted": "2026-12-22T00:00:00.000Z"
-    },
-    {
-      "t": "Assurance XL Trainee Programm Start ab Oktober 2021",
-      "co": "EY",
+      "t": "Junior Systemengineer m/w",
+      "co": "CH_Prog_Partner_Whatjobs_Mixed_CPC",
       "loc": "Schweiz",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.nzz.ch/job/assurance-xl-trainee-programm-start-ab-oktober-2021/204989",
-      "posted": "2026-12-20T00:00:00.000Z"
+      "u": "https://ch.trabajo.org/stellenangebot-5483-dcc26aaf7845d07c301135a7b518ff71",
+      "posted": "2026-12-21T00:00:00.000Z"
     },
     {
       "t": "Nachwuchsführungskräfte Retail 1",
@@ -124,6 +113,28 @@
       "posted": "2026-12-10T00:00:00.000Z"
     },
     {
+      "t": "Sales Traineeship (FR/ITA)",
+      "co": "MyBikePlan AG",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=649932069890100457",
+      "posted": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "t": "Front Office Trainee (m/w/d)",
+      "co": "Mandarin Oriental Palace Luzern",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.womenforhire.com/job/switzerland/horw-lu/front-office-trainee-m-w-d-309162/",
+      "posted": "2026-12-10T00:00:00.000Z"
+    },
+    {
       "t": "Business Performance & Sustainability Graduate (m/w/d)",
       "co": "Equans Switzerland AG",
       "loc": "Schweiz",
@@ -133,17 +144,6 @@
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
       "u": "https://www.jobscout24.ch/de/job/5ef5d2ea-1cab-4c29-aca2-7debec7ef4a6/",
       "posted": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "t": "Digital Growth Marketing Manager:in – Homeoffice & Flexibilität",
-      "co": "innova Versicherungen AG",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://talents.studysmarter.de/companies/innova-versicherungen-ag/bern/digital-growth-marketing-managerin-homeoffice-flexibilitaet-50609324/",
-      "posted": "2026-12-06T00:00:00.000Z"
     },
     {
       "t": "Sales Business Development Associate",
@@ -157,28 +157,6 @@
       "posted": "2026-12-04T00:00:00.000Z"
     },
     {
-      "t": "International Traineeship Program - Global Operations / Engineering",
-      "co": "SIKA",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://che.sika.com/de/karriere/jobs/job-posting-page/jid-d273d474-7df1-46a9-ba3c-8c5739847303.html",
-      "posted": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "t": "Senior  Account Manager",
-      "co": "SIX Group",
-      "loc": "Schweiz",
-      "gate": "r",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://www.recruit.net/job/senior-account-manager-jobs/10322787880A5FD7",
-      "posted": "2026-12-01T00:00:00.000Z"
-    },
-    {
       "t": "Account Manager/Account Director",
       "co": "Mavericx",
       "loc": "Genf",
@@ -190,14 +168,14 @@
       "posted": "2021-09-23T00:00:00.000Z"
     },
     {
-      "t": "Key Account Manager (m/f/d)",
-      "co": "International SOS",
-      "loc": "Schweiz",
-      "gate": "a",
+      "t": "Account Executive New Geneva, Switzerland",
+      "co": "Ripple Inc.",
+      "loc": "Genf",
+      "gate": "g",
       "lane": "tech",
       "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://opportunities.internationalsos.com/careers/job/563980771008493",
+      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
+      "u": "https://bebee.com/ch/jobs/account-executive-new-geneva-switzerland-ripple-inc-genf--techmap_ch_55077995664",
       "posted": null
     },
     {
@@ -223,6 +201,17 @@
       "posted": null
     },
     {
+      "t": "Senior Sales & Account Manager/in Banking Romandie (80-100%)",
+      "co": "SIX Group Services AG",
+      "loc": "Genf",
+      "gate": "r",
+      "lane": "tech",
+      "cool": false,
+      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
+      "u": "https://bebee.com/ch/jobs/senior-sales-account-manager-in-banking-romandie-80-100-six-group-services-ag-geneva-ch--t7xk-982648610",
+      "posted": null
+    },
+    {
       "t": "Key Account Manager (m/f/d) Industrial Automation - Romandie",
       "co": "Imi Plc",
       "loc": "Schweiz",
@@ -232,17 +221,6 @@
       "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
       "u": "https://www.jobleads.com/ch/job/key-account-manager-m-f-d-industrial-automation-romandie--genf--e6dc483a86e01c79142fcc9c0ad0a5979",
       "posted": null
-    },
-    {
-      "t": "Minijob / Nebenjob / Ferienjob / Remote: Teilnehmer für bezahlte Studien gesucht!",
-      "co": "TestingTime AG",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "studi",
-      "cool": false,
-      "why": "Teilzeit/Aushilfe in Schweiz — neben dem Studium machbar.",
-      "u": "https://ch.jooble.org/jdp/-6391937631239532097",
-      "posted": "2026-12-24T00:00:00.000Z"
     },
     {
       "t": "Mitarbeiter/-in Rezeption / Empfang",
