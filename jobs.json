@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-31",
-  "source": "Automatisch aktualisiert - 21 Karriere + 3 Studi-Jobs (Google Jobs)",
+  "updated": "2027-01-01",
+  "source": "Automatisch aktualisiert - 14 Karriere + 4 Studi-Jobs (Google Jobs)",
   "jobs": [
+    {
+      "t": "Growth Marketing Manager",
+      "co": "The Flex",
+      "loc": "Schweiz",
+      "gate": "a",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://ch.linkedin.com/jobs/view/growth-marketing-manager-at-the-flex-4507826642",
+      "posted": "2026-12-31T18:00:00.000Z"
+    },
     {
       "t": "Bern: Digital Marketing Manager (a) – Remote (DACH-RAUM) – EduTech - €55,000",
       "co": "Recrudo - Marketing Jobs",
@@ -11,7 +22,29 @@
       "cool": false,
       "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
       "u": "https://www.recrudo.com/jobs/digital-marketing-manager-a-remote-dach-raum-edutech-55000-881",
-      "posted": "2026-12-30T21:00:00.000Z"
+      "posted": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "t": "Digital Marketing & Campaigning (m/w/d, 80-100 %)",
+      "co": "ASTAG Schweizerischer Nutzfahrzeugverband",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
+      "u": "https://www.jobs.ch/de/stellenangebote/detail/0623390e-8a93-423c-a719-6029c521d4d7/",
+      "posted": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "t": "Digital Marketing & Campaigning",
+      "co": "confidential",
+      "loc": "Bern",
+      "gate": "g",
+      "lane": "growth",
+      "cool": false,
+      "why": "Growth/Marketing-Rolle in Bern — passt zu deinem Fokus.",
+      "u": "https://ch.jooble.org/jdp/2487203553459774861",
+      "posted": "2026-12-29T00:00:00.000Z"
     },
     {
       "t": "Nachwuchsführungskräfte Retail",
@@ -38,35 +71,35 @@
     {
       "t": "Junior Controller / Junior Controllerin - Fr.80'000 - Fr.90'000 Pro Jahr",
       "co": "CareerWallet",
-      "loc": "Schweiz",
+      "loc": "Bettenhausen",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=650964450688765161",
+      "why": "Sales/Business-Development in Bettenhausen — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.talent.com/view?id=650964496098397417",
       "posted": "2026-12-28T00:00:00.000Z"
     },
     {
       "t": "VIP Guest Services Management Trainee 100% (m/w/i)",
       "co": "Grand Resort Bad Ragaz",
-      "loc": "Grüsch",
+      "loc": "Bonaduz",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Grüsch — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://jobs.womenforhire.com/job/switzerland/grusch-gr/vip-guest-services-management-trainee-100-m-w-i-419010/",
+      "why": "Sales/Business-Development in Bonaduz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://jobs.womenforhire.com/job/switzerland/bonaduz-gr/vip-guest-services-management-trainee-100-m-w-i-400751/",
       "posted": "2026-12-28T00:00:00.000Z"
     },
     {
-      "t": "Senior Manager, Business Development - $153,700 - $233,600 A Year",
-      "co": "Electronic Arts",
-      "loc": "Genf",
-      "gate": "r",
-      "lane": "tech",
+      "t": "Store Manager Trainee",
+      "co": "JYSK GmbH (Switzerland)",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=650964495918632169",
-      "posted": "2026-12-27T00:00:00.000Z"
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://ch.trabajo.org/stellenangebot-1917-2b312f8e93ed6afb6c61bfe23af90223",
+      "posted": "2026-12-26T00:00:00.000Z"
     },
     {
       "t": "Trainee Sales B2B - 100%",
@@ -80,39 +113,6 @@
       "posted": "2026-12-25T00:00:00.000Z"
     },
     {
-      "t": "Trainee-Programm – Unabhängige Vermögensberatung, 80-100%, Baden",
-      "co": "VZ VermögensZentrum AG",
-      "loc": "Baden",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Baden — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=649942685778512386",
-      "posted": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "t": "Business Development Manager - AdTech",
-      "co": "Jobgether",
-      "loc": "Genf",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobilize.com/amp/job/ch-geneva-business-development-manager-adtech-jobgether-hiring-now",
-      "posted": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "t": "Enterprise Account Manager, Uber Eats - Geneva",
-      "co": "Uber",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://jobs.uber.com/en/jobs/306943",
-      "posted": "2026-12-22T00:00:00.000Z"
-    },
-    {
       "t": "Assurance XL Trainee Programm Start ab Oktober 2021",
       "co": "EY",
       "loc": "Schweiz",
@@ -122,6 +122,17 @@
       "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
       "u": "https://jobs.nzz.ch/job/assurance-xl-trainee-programm-start-ab-oktober-2021/204989",
       "posted": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "t": "Cluster Reservation Trainee (m/w/d)",
+      "co": "MOHG Forever Fans",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "konzern",
+      "cool": false,
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://alumni.mandarinoriental.com/jobs/cluster-reservation-trainee-m-w-d-luzern-switzerland",
+      "posted": "2026-12-16T00:00:00.000Z"
     },
     {
       "t": "Nachwuchsführungskräfte Retail 1",
@@ -135,103 +146,15 @@
       "posted": "2026-12-15T00:00:00.000Z"
     },
     {
-      "t": "100% Business Development Officer",
-      "co": "Academic Work Switzerland SA",
+      "t": "Trainee Business Intelligence (12 Monate)",
+      "co": "Gonser AG",
       "loc": "Schweiz",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://www.jobup.ch/en/jobs/detail/94f5583a-1349-4b25-a536-3644334eab30/",
-      "posted": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "t": "Geneva Trainee Associate (International Trade)",
-      "co": "Sidley Austin LLP",
-      "loc": "Genf",
       "gate": "g",
       "lane": "konzern",
       "cool": false,
-      "why": "Sales/Business-Development in Genf — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.linkedin.com/jobs/view/geneva-trainee-associate-international-trade-at-sidley-austin-llp-4500281158",
+      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
+      "u": "https://de.glassdoor.ch/job-listing/jv?jl=1010322366281",
       "posted": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "t": "Trainee Electrical Engineering in Nuclear",
-      "co": "Axpo Group",
-      "loc": "Schweiz",
-      "gate": "g",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Sales/Business-Development in Schweiz — skalierbarer Einstieg, dein Kernpfad.",
-      "u": "https://ch.talent.com/view?id=641863025553246223",
-      "posted": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "t": "Sales Account Specialist Geneva, Switzerland Marketing & Sales Posted 2 hours ago",
-      "co": "DSM-Firmenich AG",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Schweiz — passt zu deinem Fokus.",
-      "u": "https://talents.studysmarter.de/companies/dsm-firmenich-ag/genf/sales-account-specialist-geneva-switzerland-marketing-sales-posted-2-hours-ago-49796649/",
-      "posted": "2026-11-25T23:02:49.000Z"
-    },
-    {
-      "t": "Global Sales Account Specialist – Fragrance, Geneva",
-      "co": "DSM-Firmenich AG",
-      "loc": "Schweiz",
-      "gate": "a",
-      "lane": "konzern",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Schweiz — nutzt deine Kommunikationsstaerke.",
-      "u": "https://talents.studysmarter.de/companies/dsm-firmenich-ag/genf/global-sales-account-specialist-fragrance-geneva-49795153/",
-      "posted": "2026-11-25T23:02:43.000Z"
-    },
-    {
-      "t": "Enterprise Account Executive, Switzerland (English & German Speaker)",
-      "co": "GitGuardian",
-      "loc": "Genf",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
-      "u": "https://careers.gitguardian.com/jobs/8200577-enterprise-account-executive-switzerland-english-german-speaker?utm_source=saasiest-jobs&utm_medium=job-board&utm_source=saasnordicjobs",
-      "posted": "2026-08-10T15:56:10.000Z"
-    },
-    {
-      "t": "Account Manager/Account Director",
-      "co": "Mavericx",
-      "loc": "Genf",
-      "gate": "r",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
-      "u": "https://ch.talent.com/view?id=534436462847395814",
-      "posted": "2021-09-23T00:00:00.000Z"
-    },
-    {
-      "t": "Account Executive New Geneva, Switzerland",
-      "co": "Ripple Inc.",
-      "loc": "Genf",
-      "gate": "g",
-      "lane": "tech",
-      "cool": false,
-      "why": "Kundennaher Einstieg in Genf — nutzt deine Kommunikationsstaerke.",
-      "u": "https://bebee.com/ch/jobs/account-executive-new-geneva-switzerland-ripple-inc-genf--techmap_ch_55077995664",
-      "posted": null
-    },
-    {
-      "t": "SENIOR BUSINESS DEVELOPMENT & MARKETING EXECUTIVE",
-      "co": "LALIVE",
-      "loc": "Genf",
-      "gate": "r",
-      "lane": "growth",
-      "cool": false,
-      "why": "Growth/Marketing-Rolle in Genf — passt zu deinem Fokus.",
-      "u": "https://bebee.com/ch/jobs/senior-business-development-marketing-executive-lalive-geneva--t7xk-928754671",
-      "posted": null
     },
     {
       "t": "HR Sachbearbeiter / HR Sachbearbeiterin 60-80% in Olten",
@@ -254,6 +177,17 @@
       "why": "Büro/Empfang in Solothurn — nutzt dein KV, sauber neben dem Studium.",
       "u": "https://ch.jooble.org/rjdp/-3378051285149093882",
       "posted": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "t": "Nebenjob Empfangsleiter (a) Aarau",
+      "co": "Studireach Jobs",
+      "loc": "Schweiz",
+      "gate": "g",
+      "lane": "studi",
+      "cool": false,
+      "why": "Büro/Empfang in Schweiz — nutzt dein KV, sauber neben dem Studium.",
+      "u": "https://www.recrudo.com/jobs/nebenjob-empfangsleiter-a-1066",
+      "posted": "2026-12-15T00:00:00.000Z"
     },
     {
       "t": "Sachbearbeiter Administration Inspektionsstelle (mwd) (50)",
